@@ -1,30 +1,24 @@
-# Plantilla de equipo — práctica cooperativa UD1
+# Hello Server — Práctica cooperativa UD1
 
-Este repositorio es el punto de partida técnico para la práctica. La
-[descripción completa, criterios y rúbrica](https://github.com/IES-Rafael-Alberti/dwes/blob/main/ud01-introduccion-entorno-servidor/03-ejercicios/03-practica-cooperativa-2026/README.md)
+**Equipo:** `DBH-AMPG-SRP`
+**Repositorio:** <https://github.com/DylaanBH9/2dawes-03-Practica-cooperativa-DBH-AMPG-SRP>
+
+La [descripción completa, criterios y rúbrica](https://github.com/IES-Rafael-Alberti/dwes/blob/main/ud01-introduccion-entorno-servidor/03-ejercicios/03-practica-cooperativa-2026/README.md)
 prevalece si alguna instrucción de este fichero queda desactualizada.
 
-Este repositorio es una plantilla pública. El profesorado crea desde ella un
-repositorio privado por equipo y añade a sus integrantes; el equipo trabaja y
-entrega en ese repositorio privado, no en la plantilla pública. En GitHub, el
-equipo no debe pulsar «Use this template» para trabajar directamente sobre la
-plantilla común.
-
-## 1. Completar al crear el repositorio
-
-- **Equipo:** nombre o identificador acordado.
-- **Integrantes y usuario GitHub:** completar la tabla.
-- **Responsabilidades/slices:** identificar quién se responsabiliza de cada
-  evidencia; el trabajo puede revisarse en equipo.
+## 1. Integrantes y slices
 
 | Integrante | Usuario GitHub | Slice o responsabilidad |
 |---|---|---|
-| Integrante 1 | `@usuario` | HTTP / traza |
-| Integrante 2 | `@usuario` | Endpoint y prueba TDD |
-| Integrante 3 | `@usuario` | Seguridad o error controlado |
-| Integrante 4 (si procede) | `@usuario` | Integración, documentación y apoyo |
+| Dylan Bauti Huelva | `@DylaanBH9` | Endpoint y prueba TDD (`GET /api/info`) e integración |
+| Antonio Manuel Pérez Gómez | `@apergom` | HTTP / traza de petición y respuesta |
+| Sara Romero Peralta | `@Sromerop0610` | Seguridad / error controlado y cabeceras HTTP |
 
-No añadas contraseñas, tokens, cookies reales, datos personales ni rutas
+Cada integrante puede seguir su slice desde la petición hasta la respuesta o el
+error. Las tareas compartidas y las revisiones cruzadas se registran en
+[`docs/team-review.md`](docs/team-review.md).
+
+No se añaden contraseñas, tokens, cookies reales, datos personales ni rutas
 locales del equipo.
 
 ## 2. Preparar y comprobar la línea base
