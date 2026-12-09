@@ -1,0 +1,147 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-0000-4000-8000-helloserverud1",
+    "name": "Hello Server UD1 — DBH-AMPG-SRP",
+    "description": "Colección de comprobación de los endpoints de la práctica cooperativa UD1.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "01 — HTML de inicio",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/",
+          "host": ["{{baseUrl}}"],
+          "path": [""]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('HTML', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('text/html'));",
+              "pm.test('saludo', () => pm.expect(pm.response.text()).to.include('Hola desde el servidor'));"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "02 — JSON de saludo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/hello",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "hello"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('mensaje', () => pm.expect(pm.response.json().message).to.eql('Hola desde el servidor'));"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "03 — Contrato GET /api/info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/info",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "info"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('application', () => pm.expect(pm.response.json().application).to.eql('hello-server'));",
+              "pm.test('purpose', () => pm.expect(pm.response.json().purpose).to.eql('observe-server-execution'));",
+              "pm.test('nosniff', () => pm.expect(pm.response.headers.get('X-Content-Type-Options')).to.eql('nosniff'));",
+              "pm.test('no-store', () => pm.expect(pm.response.headers.get('Cache-Control')).to.eql('no-store'));"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "04 — Salud",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('200 OK', () => pm.response.to.have.status(200));",
+              "pm.test('UP', () => pm.expect(pm.response.json().status).to.eql('UP'));"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "05 — Error 404 controlado",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/does-not-exist",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "does-not-exist"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('404 Not Found', () => pm.response.to.have.status(404));",
+              "pm.test('JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+              "pm.test('status del cuerpo', () => pm.expect(pm.response.json().status).to.eql(404));",
+              "pm.test('ruta devuelta', () => pm.expect(pm.response.json().path).to.eql('/api/does-not-exist'));"
+            ]
+          }
+        }
+      ],
+      "response": []
+    }
+  ]
+}
