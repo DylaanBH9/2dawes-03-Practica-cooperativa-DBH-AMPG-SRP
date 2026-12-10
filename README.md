@@ -2,8 +2,6 @@
 
 **Equipo:** `DBH-AMPG-SRP`
 **Repositorio:** <https://github.com/DylaanBH9/2dawes-03-Practica-cooperativa-DBH-AMPG-SRP>
-**Issue de entrega:** [#1](https://github.com/DylaanBH9/2dawes-03-Practica-cooperativa-DBH-AMPG-SRP/issues/1)
-**Release:** `v1.0.0`
 
 Práctica cooperativa de la UD1: flujo mínimo de servidor que relaciona mensaje
 HTTP, endpoint, prueba TDD, entorno reproducible y una medida de seguridad.
@@ -156,13 +154,13 @@ docs/
 
 ## 10. Reparto de commits
 
-Los commits se reparten entre las tres cuentas y cubren del 9 al 10 de diciembre
-de 2026:
+Los commits de trabajo se reparten entre las tres cuentas y cubren del 9 al 10
+de diciembre de 2026. La tabla no cuenta el commit inicial de la plantilla:
 
 | Integrante | Commits | Aportación principal |
 |---|---:|---|
-| Dylan Bauti Huelva (`@DylaanBH9`) | 5 | Test y endpoint `/api/info`, evidencia TDD, README final |
-| Antonio Manuel Pérez Gómez (`@apergom`) | 4 | Tabla de equipo, traza HTTP, colección Postman, revisión cruzada |
+| Dylan Bauti Huelva (`@DylaanBH9`) | 6 | Test y endpoint `/api/info`, evidencia TDD, README final |
+| Antonio Manuel Pérez Gómez (`@apergom`) | 5 | Tabla de equipo, traza HTTP, colección Postman, revisión cruzada |
 | Sara Romero Peralta (`@Sromerop0610`) | 5 | Tests y código del `404`, cabeceras de seguridad y su justificación |
 
 ## 11. Declaración de uso de IA
@@ -177,8 +175,6 @@ incluyeron secretos, credenciales ni datos personales.
 ## 12. Entrega y defensa
 
 - Repositorio: <https://github.com/DylaanBH9/2dawes-03-Practica-cooperativa-DBH-AMPG-SRP>
-- Issue de entrega: [#1](https://github.com/DylaanBH9/2dawes-03-Practica-cooperativa-DBH-AMPG-SRP/issues/1)
-- Release: `v1.0.0`
 - Cada integrante entrega individualmente en Moodle el enlace al mismo
   repositorio.
 - Preparación de la defensa: cada persona debe poder explicar su slice desde la
